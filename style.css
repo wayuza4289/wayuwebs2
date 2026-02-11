@@ -1,0 +1,92 @@
+/* กำหนดฟอนต์และพื้นหลัง */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6; /* พื้นหลังเทาอ่อน สบายตา */
+  color: #333;
+}
+
+/* ส่วนหัวและเมนู */
+header {
+  background-color: #4A90E2; /* ฟ้าสะอาดตา */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white; /* ตัวอักษรสีขาว สะอาดตา */
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ส่วนเนื้อหา */
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 180px; /* ปรับขนาดความกว้างรูป */
+  height: auto; /* ความสูงปรับตามอัตโนมัติ */
+  float: left; /* ให้รูปลอยไปทางซ้าย */
+  margin-right: 20px; /* เพิ่มช่องว่างด้านขวารูป ไม่ให้ข้อความติดรูปเกินไป */
+  margin-bottom: 10px; /* เพิ่มช่องว่างด้านล่างรูป */
+  border-radius: 10px; /* ทำขอบมน (หรือใช้ 50% ถ้าอยากให้เป็นวงกลม) */
+  border: 3px solid #4A90E2;
+}
+
+/* ป้องกันไม่ให้เนื้อหาส่วนล่างไหลขึ้นมาปน */
+.content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* จัดการกล่องรวมรูปภาพ */
+.hobby-gallery {
+  display: flex; /* ให้เรียงต่อกันในแนวนอน */
+  flex-wrap: wrap; /* ถ้ารูปเยอะเกินหน้าจอ ให้ขึ้นบรรทัดใหม่เอง */
+  gap: 20px; /* ระยะห่างระหว่างรูป */
+  justify-content: center; /* จัดรูปให้ตรงกลางหน้าจอ */
+  margin-bottom: 20px;
+}
+
+/* จัดการแต่ละรูปและคำบรรยาย */
+.hobby-item {
+  width: 200px; /* กำหนดความกว้างของแต่ละรูป */
+  text-align: center; /* จัดข้อความใต้รูปให้อยู่ตรงกลาง */
+}
+
+.hobby-item img {
+  width: 100%; /* ให้รูปกว้างเต็มขนาด 200px ของกล่องแม่ */
+  height: 150px; /* กำหนดความสูงให้เท่ากันทุกรูป */
+  object-fit: cover; /* ตัดขอบรูปสวนเกินออกเพื่อให้รูปไม่เบี้ยว */
+  border-radius: 8px; /* ทำขอบมน */
+  border: 2px solid #ddd;
+}
+
+/* ส่วนท้าย */
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8em;
+  color: #f38b8b;
+  background-color: #834545;
+  margin-top: 30px;
+}
